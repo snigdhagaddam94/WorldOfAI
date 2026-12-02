@@ -324,3 +324,5 @@
 - [ ] https://www.pinterestcareers.com/jobs/?gh_jid=8213988 | Pinterest |  Data Analytics Engineer II
 
 - [ ] https://job-boards.greenhouse.io/twilio/jobs/8393933 | Twilio | Staff Data Engineer
+
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8039111003 | Affirm | Analytics Manager, Full Stack
