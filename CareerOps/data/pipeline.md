@@ -328,3 +328,7 @@
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8039111003 | Affirm | Analytics Manager, Full Stack
 
 - [ ] https://www.fivetran.com/careers/job?gh_jid=8222882003 | Fivetran | Senior Web Growth & Analytics Manager
+
+- [ ] https://instacart.careers/job/?gh_jid=8447856 | Instacart | Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team
+- [ ] https://instacart.careers/job/?gh_jid=8444149 | Instacart | Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team
+- [ ] https://www.fivetran.com/careers/job?gh_jid=8219819003 | Fivetran | Senior Web Growth & Analytics Manager
