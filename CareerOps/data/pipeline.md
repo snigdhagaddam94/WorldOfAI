@@ -339,3 +339,5 @@
 - [ ] https://instacart.careers/job/?gh_jid=8458414 | Instacart | Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team 
 - [ ] https://jobs.dropbox.com/listing/8366661?gh_jid=8366661 | Dropbox | Marketing Analytics Manager, Revenue Operations
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504612008 | Anthropic | Technical Solutions Specialist, Data Operations 
+
+- [ ] https://www.okta.com/company/careers/opportunity/8448771?gh_jid=8448771 | Okta | Senior Data Engineering Manager
