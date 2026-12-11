@@ -341,3 +341,5 @@
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504612008 | Anthropic | Technical Solutions Specialist, Data Operations 
 
 - [ ] https://www.okta.com/company/careers/opportunity/8448771?gh_jid=8448771 | Okta | Senior Data Engineering Manager
+
+- [ ] https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002 | Lyft | Data Engineer, Safety & Customer Care
