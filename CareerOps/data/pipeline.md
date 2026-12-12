@@ -343,3 +343,8 @@
 - [ ] https://www.okta.com/company/careers/opportunity/8448771?gh_jid=8448771 | Okta | Senior Data Engineering Manager
 
 - [ ] https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002 | Lyft | Data Engineer, Safety & Customer Care
+
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8223054003 | Affirm | Analytics Lead, Full Stack (Merchant Pricing)
+- [ ] https://www.fivetran.com/careers/job?gh_jid=8221933003 | Fivetran | Sr. Analytics Engineer - R&D
+- [ ] https://www.okta.com/company/careers/job-listing/?gh_jid=8448771 | Okta | Senior Data Engineering Manager
+- [ ] https://www.okta.com/company/careers/job-listing/?gh_jid=8384001 | Okta | Senior Software Engineer, Data Platform
