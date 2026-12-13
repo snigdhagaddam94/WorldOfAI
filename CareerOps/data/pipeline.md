@@ -348,3 +348,5 @@
 - [ ] https://www.fivetran.com/careers/job?gh_jid=8221933003 | Fivetran | Sr. Analytics Engineer - R&D
 - [ ] https://www.okta.com/company/careers/job-listing/?gh_jid=8448771 | Okta | Senior Data Engineering Manager
 - [ ] https://www.okta.com/company/careers/job-listing/?gh_jid=8384001 | Okta | Senior Software Engineer, Data Platform
+
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8223056003 | Affirm | Analytics Lead, Full Stack (Merchant Pricing)
