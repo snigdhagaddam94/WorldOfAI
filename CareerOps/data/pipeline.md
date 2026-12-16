@@ -350,3 +350,5 @@
 - [ ] https://www.okta.com/company/careers/job-listing/?gh_jid=8384001 | Okta | Senior Software Engineer, Data Platform
 
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8223056003 | Affirm | Analytics Lead, Full Stack (Merchant Pricing)
+
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8228475003 | Affirm | Senior Software Engineer, Backend (Analytics Engineering EU)
