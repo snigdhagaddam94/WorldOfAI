@@ -352,3 +352,5 @@
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8223056003 | Affirm | Analytics Lead, Full Stack (Merchant Pricing)
 
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8228475003 | Affirm | Senior Software Engineer, Backend (Analytics Engineering EU)
+
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8228477003 | Affirm | Senior Software Engineer, Backend (Analytics Engineering EU)
