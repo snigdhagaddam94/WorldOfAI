@@ -354,3 +354,5 @@
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8228475003 | Affirm | Senior Software Engineer, Backend (Analytics Engineering EU)
 
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8228477003 | Affirm | Senior Software Engineer, Backend (Analytics Engineering EU)
+
+- [ ] https://www.okta.com/company/careers/job-listing/?gh_jid=8204938 | Okta | Marketing Analytics Manager
